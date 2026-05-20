@@ -8,6 +8,17 @@
   --color-white: #ffffff;
 }
 
+.text-blue-300 {
+  color: var(--color-blue-300);
+}
+.text-blue-900 {
+  color: var(--color-blue-900);
+}
+
+.text-white {
+  color: var(--color-white);
+}
+
 .bellefair-regular {
   font-family: "Bellefair", serif;
   font-weight: 400;
@@ -19,9 +30,29 @@
   font-weight: 400;
   font-style: normal;
 }
+.barlow-condensed-bold {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
 
 .barlow-regular {
   font-family: "Barlow", sans-serif;
   font-weight: 400;
   font-style: normal;
+}
+
+body {
+  font-family: "Bellefair", serif;
+}
+
+.active {
+  border-right-width: 4px;
+}
+
+@media (min-width: 768px) {
+  .active {
+    border-right: none;
+    border-bottom-width: 4px;
+  }
 }
