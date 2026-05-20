@@ -11,7 +11,7 @@ function AppLayout() {
     setMenuOpen((open: boolean) => !open);
   }
   return (
-    <div className="bg-[url('../../public/home/background-home-mobile.jpg')] bg-cover bg-contain h-screen relative md:bg-[url('../../public/home/background-home-tablet.jpg')] lg:bg-[url('../../public/home/background-home-desktop.jpg')]">
+    <div className="bg-[url('/home/background-home-mobile.jpg')] bg-cover bg-contain h-screen relative md:bg-[url('/home/background-home-tablet.jpg')] lg:bg-[url('/home/background-home-desktop.jpg')]">
       <header className="flex py-[24px] md:gap-20 lg:gap-72">
         <div className="w-full md:w-auto pl-[24px]">
           <img src={Logo} alt="Website logo" className="w-[40px] h-[40px]" />
